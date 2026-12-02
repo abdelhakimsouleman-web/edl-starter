@@ -8,7 +8,9 @@ dependencies = [
     "uvicorn[standard]>=0.54.0",
     "pydantic>=2.14.0",
     "httpx2>=2.16.0",  # Required by FastAPI TestClient
-    # sqlalchemy and psycopg2-binary will be added in TP 3
+    # Base de données (TP 3)
+    "sqlalchemy>=2.1.9",
+    "psycopg[binary]>=3.3.9",
 ]
 
 [build-system]
